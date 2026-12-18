@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>امتحان الرياضيات – الصف العاشر – الفصل الأول</title>
+<meta name="claude:search" content="امتحان رياضيات تفاعلي للصف العاشر (الفصل الدراسي الأول، سلطنة عُمان) من 60 سؤالًا صعبًا: اختيار من متعدد ومقالي، يغطي الوحدات من 1 إلى 8 مع حلول نموذجية وتصحيح تلقائي ومؤقت. تصميم بنفسجي.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f0ff;--card:#fff;--tx:#1e1033;--mu:#6b5b87;--p:#6d28d9;--p2:#a78bfa;--soft:#ede9fe;--ok:#15803d;--okb:#dcfce7;--no:#b91c1c;--nob:#fee2e2;--bd:#ddd0fb;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#150c28;--card:#221342;--tx:#f1eaff;--mu:#b9a8da;--p:#a78bfa;--p2:#7c3aed;--soft:#2e1a57;--ok:#86efac;--okb:#14391f;--no:#fca5a5;--nob:#451a1a;--bd:#3b2670}}
+:root[data-theme="dark"]{--bg:#150c28;--card:#221342;--tx:#f1eaff;--mu:#b9a8da;--p:#a78bfa;--p2:#7c3aed;--soft:#2e1a57;--ok:#86efac;--okb:#14391f;--no:#fca5a5;--nob:#451a1a;--bd:#3b2670}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Cairo,Tahoma,Arial,sans-serif;line-height:1.8}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#4c1d95;z-index:30}
+.hero{background:linear-gradient(135deg,#4c1d95,#7c3aed 60%,#a78bfa);color:#fff;text-align:center;padding:34px 18px 40px;border-radius:0 0 28px 28px}
+.hero h1{margin:0 0 6px;font-size:clamp(22px,5vw,34px);font-weight:800}
+.hero p{margin:4px auto;max-width:620px;opacity:.92;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px}
+.chip{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:3px 14px;font-size:13px}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--card);border-bottom:1px solid var(--bd);box-shadow:0 2px 10px #6d28d91f;padding:8px 14px;display:flex;align-items:center;gap:12px;justify-content:space-between}
+.bar .t{font-weight:800;color:var(--p);font-size:18px;direction:ltr;min-width:78px}
+.prog{flex:1;height:10px;background:var(--soft);border-radius:9px;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--p2),var(--p));transition:.3s}
+.bar small{color:var(--mu);white-space:nowrap}
+main{max-width:820px;margin:0 auto;padding:18px 14px 60px}
+h2.u{margin:30px 0 12px;padding:10px 16px;background:linear-gradient(90deg,var(--p),var(--p2));color:#fff;border-radius:14px;font-size:18px}
+.q{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:16px 16px 14px;margin:14px 0;box-shadow:0 4px 14px #6d28d914}
+.q.ok{border-color:var(--ok)}.q.no{border-color:var(--no)}
+.qh{display:flex;align-items:center;gap:8px;margin-bottom:6px;flex-wrap:wrap}
+.n{background:var(--p);color:#fff;border-radius:10px;padding:0 12px;font-weight:800}
+.tag{font-size:12px;background:var(--soft);color:var(--p);border-radius:99px;padding:0 10px}
+.qt{font-size:17px;margin:6px 0 10px}
+.m{direction:ltr;unicode-bidi:isolate;display:inline-block;background:var(--soft);border-radius:6px;padding:0 6px;font-family:Cambria,'Times New Roman',serif;font-size:1.05em}
+.o{display:flex;align-items:center;gap:10px;width:100%;text-align:right;font:inherit;color:inherit;background:var(--bg);border:2px solid var(--bd);border-radius:14px;padding:8px 12px;margin:7px 0;cursor:pointer;transition:.15s}
+.o:hover{border-color:var(--p2)}
+.o b{flex:none;width:32px;height:32px;border-radius:50%;border:2px solid var(--p2);display:grid;place-items:center;color:var(--p)}
+.o.sel{border-color:var(--p);background:var(--soft)}.o.sel b{background:var(--p);color:#fff}
+.o.c{border-color:var(--ok);background:var(--okb)}.o.w{border-color:var(--no);background:var(--nob)}
+.o:disabled{cursor:default}
+textarea,input.a{width:100%;font:inherit;color:inherit;background:var(--bg);border:2px solid var(--bd);border-radius:12px;padding:8px 12px;margin:6px 0}
+textarea{min-height:84px;resize:vertical}
+textarea:focus,input.a:focus{outline:none;border-color:var(--p)}
+.lbl{font-size:13px;color:var(--mu)}
+.sol{display:none;margin-top:10px;background:var(--soft);border-right:5px solid var(--p);border-radius:10px;padding:8px 14px;font-size:15px}
+.show .sol{display:block}
+.btn{font:inherit;font-weight:800;background:linear-gradient(135deg,var(--p),var(--p2));color:#fff;border:0;border-radius:14px;padding:12px 30px;cursor:pointer;font-size:17px}
+.btn.g{background:var(--soft);color:var(--p)}
+.fin{text-align:center;margin:30px 0}
+#res{display:none;background:var(--card);border:2px solid var(--p);border-radius:22px;padding:20px;text-align:center;margin:18px 0}
+#res .big{font-size:48px;font-weight:800;color:var(--p)}
+.ur{display:flex;align-items:center;gap:10px;margin:8px 0;text-align:right;font-size:14px}
+.ur span:first-child{width:190px;flex:none}.ur .prog{height:12px}
+.fb{font-weight:800;margin-top:6px}
+.fb.ok{color:var(--ok)}.fb.no{color:var(--no)}
+@media(max-width:520px){.ur span:first-child{width:110px}}
+#lg{position:fixed;inset:0;z-index:50;background:linear-gradient(135deg,#4c1d95,#7c3aed 60%,#a78bfa);display:grid;place-items:center;padding:20px;overflow:auto}.lgc{background:var(--card);border-radius:22px;padding:26px;max-width:420px;width:100%;max-height:92vh;overflow:auto;text-align:center;box-shadow:0 20px 50px #0005}.lgc h2{margin:0 0 4px;color:var(--p)}.lgc input{text-align:center;font-size:18px}.lgc .btn{width:100%;margin-top:8px}.err{color:var(--no);min-height:26px;font-weight:800}.ex{margin-top:8px}.ex pre{white-space:pre-wrap;font:inherit;background:var(--card);border:1px dashed var(--p2);border-radius:10px;padding:8px 12px;margin:8px 0 0}table.rt{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px}table.rt td,table.rt th{border-bottom:1px solid var(--bd);padding:6px}
+</style>
+</head>
+<body>
+<div id="lg"><div class="lgc"><h2>📐 امتحان الرياضيات</h2><p class="lbl">الصف العاشر · الفصل الأول</p><input class="a" id="nm" placeholder="اكتب اسمك الكامل" autocomplete="name"><div class="err" id="er"></div><button class="btn" id="go">بدء الامتحان</button><hr style="margin:20px 0;border:0;border-top:1px solid var(--bd)"><p class="lbl">للمعلمة فقط: عرض النتائج</p><input class="a" id="pw" type="password" inputmode="numeric" dir="ltr" placeholder="كلمة المرور"><button class="btn g" id="tr">📋 نتائج الطلاب</button><div id="tb"></div></div></div>
+<header class="hero">
+<h1>📐 امتحان الرياضيات – الصف العاشر</h1>
+<p>الفصل الدراسي الأول · الوحدات من 1 إلى 8 · مستوى صعب جدًا</p>
+<div class="chips"><span class="chip">60 سؤالًا</span><span class="chip">40 اختيار من متعدد (ضع دائرة)</span><span class="chip">20 سؤالًا مقاليًا (حل)</span><span class="chip">120 دقيقة</span></div>
+</header>
+<div class="bar"><span class="t" id="tm">120:00</span><div class="prog"><i id="pg"></i></div><small id="cnt">0 / 60</small></div>
+<main>
+<div id="res"></div>
+<div id="qs"></div>
+<div class="fin"><button class="btn" id="sub">تسليم الامتحان ✔</button></div>
+</main>
+<script>
+const U=["","التمثيلات البيانية","جمع البيانات وتمثيلها","المعالجة الجبرية","الدوائر","المقاييس الإحصائية","التناسب","المزيد من التمثيلات الإحصائية","الدوال"];
+/* [وحدة, نص, اختيارات (الأولى صحيحة) أو إجابة نصية, الحل] */
+const Q=[
+[1,"يُحوَّل بين الكيلومترات والأميال بالعلاقة `8 km = 5 miles`. سرعة سيارة `72 miles/h`، فما سرعتها بالكيلومتر في الساعة؟",["115.2","45","90","112.5"],"الميل الواحد = 8 ÷ 5 = 1.6 km، إذن 72 × 1.6 = 115.2 km/h."],
+[1,"أي النقاط الآتية تحقق المتباينات الثلاث معًا: `y > x − 2` ، `y ≤ 6 − x` ، `x ≥ 0` ؟",["(2, 3)","(4, 3)","(1, 6)","(−1, 2)"],"(2,3): 3>0 ✓ ، 3≤4 ✓ ، 2≥0 ✓. أما (4,3): 3≤2 ✗ ، و(1,6): 6≤5 ✗ ، و(−1,2): x≥0 ✗."],
+[1,"في مسألة برمجة خطية، الدالة المطلوب تعظيمها `P = 2x + 3y` والقيود: `x ≥ 0` ، `y ≥ 0` ، `x + y ≤ 8` ، `x + 2y ≤ 12`. أوجد أكبر قيمة للدالة P.","20","رءوس منطقة الحل: (0,0) ، (8,0) ، (0,6) ، وتقاطع المستقيمين (4,4). قيم P: 0 ، 16 ، 18 ، 20. إذن الأكبر 20 عند (4,4)."],
+[1,"أوجد معادلة المستقيم المار بالنقطة `A(1, 2)` والموازي للمستقيم المار بالنقطتين `(−2, 5)` و `(4, −7)`.",["y = −2x + 4","y = 2x","y = −2x − 4","y = ½x + 1.5"],"الميل = (−7−5)/(4+2) = −2. المعادلة: y − 2 = −2(x − 1) ⇒ y = −2x + 4."],
+[1,"المستقيم المار بالنقطتين `(2, k)` و `(5, 11)` يوازي المستقيم `2y = 4x + 1`. أوجد قيمة k.","5","ميل المستقيم المعطى = 2. إذن (11 − k)/(5 − 2) = 2 ⇒ 11 − k = 6 ⇒ k = 5."],
+[1,"يوضح التمثيل البياني (السرعة – الزمن) لجسم: تزداد سرعته بانتظام من 0 إلى `12 m/s` خلال 4 ثوانٍ، ثم يتحرك بسرعة ثابتة 6 ثوانٍ، ثم تتناقص سرعته بانتظام إلى 0 خلال 5 ثوانٍ. ما المسافة الكلية التي قطعها؟",["126 m","96 m","108 m","132 m"],"المسافة = المساحة تحت المنحنى: ½×4×12 = 24 ، 6×12 = 72 ، ½×5×12 = 30. المجموع = 126 m."],
+[1,"في تمثيل (المسافة – الزمن): ركب دراج 40 km في ساعتين، ثم توقف نصف ساعة، ثم عاد إلى نقطة البداية في ساعتين ونصف. ما سرعته المتوسطة لكامل الرحلة؟",["16 km/h","0 km/h","17.8 km/h","32 km/h"],"المسافة الكلية = 40 + 40 = 80 km، والزمن الكلي = 2 + 0.5 + 2.5 = 5 h. السرعة المتوسطة = 80 ÷ 5 = 16 km/h (وليس الإزاحة)."],
+[1,"كم نقطة إحداثياها عددان صحيحان تحقق المتباينات: `x ≥ 1` ، `y ≥ 1` ، `2x + y ≤ 9` ؟","16","x=1: y من 1 إلى 7 (7 نقاط). x=2: y≤5 (5). x=3: y≤3 (3). x=4: y≤1 (1). المجموع = 7+5+3+1 = 16."],
+[2,"قِيسَ زمن عدّاء لأقرب `0.1 s` ووقع في الفئة `12.0 – 12.4`. ما الحد الأعلى الحقيقي لهذه الفئة؟",["12.45","12.4","12.5","12.35"],"القياس لأقرب 0.1 يعني أن الخطأ ±0.05، فالحد الأعلى الحقيقي = 12.4 + 0.05 = 12.45."],
+[2,"في مدرسة 120 طالبًا، منهم 70 طالبة. 45 طالبًا (من الجنسين) يدرسون الفن، ومن بينهم 28 ولدًا. كم طالبة لا تدرس الفن؟",["53","17","22","33"],"عدد الأولاد = 50. الطالبات اللواتي يدرسن الفن = 45 − 28 = 17. إذن اللواتي لا يدرسن = 70 − 17 = 53."],
+[2,"في استبيان لـ 80 شخصًا: 35 يحبون الشاي، و28 يحبون القهوة، و12 يحبون الاثنين معًا. كم شخصًا لا يحب أيًّا منهما؟","29","من يحب أحدهما على الأقل = 35 + 28 − 12 = 51. إذن لا يحب أيًّا منهما = 80 − 51 = 29."],
+[2,"أي مما يأتي بيانات (متصلة) و(ثانوية) معًا؟",["بيانات كمية أمطار صلالة المأخوذة من موقع الأرصاد الجوية","طول زملاء الصف الذين قاسهم الطالب بنفسه","عدد الكتب في مكتبة المدرسة","عدد الأهداف التي سجلها فريق في مباريات الدوري من الموقع الرسمي"],"الأمطار تُقاس (متصلة)، وأُخذت من مصدر جاهز (ثانوية). الخيار الثاني متصل لكنه أولي، والأخيران منفصلان."],
+[2,"جدول تكراري فيه أربع فئات تكراراتها: `6` ، `x` ، `2x` ، `14`، ومجموع التكرارات 50. ما تكرار الفئة الثالثة (2x)؟","20","6 + x + 2x + 14 = 50 ⇒ 3x = 30 ⇒ x = 10، إذن 2x = 20."],
+[2,"أي صياغة تُعدّ أفضل سؤالًا في استبيان عن زمن المذاكرة اليومي؟",["كم ساعة تذاكر يوميًا؟ أقل من 1 / من 1 إلى أقل من 2 / من 2 إلى أقل من 3 / 3 فأكثر","هل توافق أن الرياضيات أجمل المواد؟ نعم / لا","كم ساعة تذاكر؟ 0–1 / 1–2 / 2–3 / 3+","هل تذاكر كثيرًا؟ نعم / لا"],"الخيار الصحيح له فئات لا تتداخل وتشمل كل الاحتمالات. الثالث فيه تداخل عند 1 و2 و3، والثاني موجَّه، والرابع غير محدد."],
+[2,"يضم مجتمع 600 طالب منهم 240 دون 16 سنة. اختيرت عينة طبقية حجمها 40 طالبًا. كم طالبًا يُختار من فئة دون 16 سنة؟",["16","14","24","10"],"النسبة = 240/600 = 0.4، إذن 0.4 × 40 = 16 طالبًا."],
+[3,"بسّط: `(x² − 9)/(x² + x − 6)`",["(x − 3)/(x − 2)","(x + 3)/(x − 2)","(x − 3)/(x + 2)","(x − 3)(x − 2)"],"البسط (x−3)(x+3) والمقام (x+3)(x−2). بحذف (x+3): (x−3)/(x−2)."],
+[3,"اكتب في أبسط صورة: `3/(x − 1) − 2/(x + 2)`",["(x + 8)/((x − 1)(x + 2))","(x + 4)/((x − 1)(x + 2))","1/((x − 1)(x + 2))","(5x + 4)/((x − 1)(x + 2))"],"البسط = 3(x+2) − 2(x−1) = 3x+6−2x+2 = x+8، والمقام المشترك (x−1)(x+2)."],
+[3,"حُلّ المعادلة `2/(x − 1) + 3/(x + 2) = 2` وأعطِ الحل الموجب.","2.5","نضرب في (x−1)(x+2): 2(x+2)+3(x−1)=2(x−1)(x+2) ⇒ 5x+1 = 2x²+2x−4 ⇒ 2x²−3x−5=0 ⇒ (2x−5)(x+1)=0. الحل الموجب x = 2.5 (والآخر −1)."],
+[3,"بسّط: `(x² − 4)/(x + 3) ÷ (x − 2)/(x² − 9)`",["(x + 2)(x − 3)","(x − 2)(x + 3)","(x + 2)/(x − 3)","(x − 3)/(x + 2)"],"القسمة = ضرب في المقلوب: (x−2)(x+2)/(x+3) × (x−3)(x+3)/(x−2) = (x+2)(x−3)."],
+[3,"أوجد قيمة x التي تحقق: `(x + 1)/(x − 2) = (x + 5)/(x + 1)`","11","الضرب التبادلي: (x+1)² = (x+5)(x−2) ⇒ x²+2x+1 = x²+3x−10 ⇒ x = 11. التحقق: 12/9 = 16/12 = 4/3 ✓."],
+[3,"اكتب في أبسط صورة: `1/(x² − 1) + 1/(x² + x)`",["(2x − 1)/(x(x − 1)(x + 1))","2/(x(x + 1))","(2x + 1)/(x(x − 1)(x + 1))","1/(x(x − 1))"],"المقامان: (x−1)(x+1) و x(x+1). المقام المشترك x(x−1)(x+1). البسط = x + (x−1) = 2x−1."],
+[3,"بسّط: `2/(x − 3) − (x + 1)/(x² − 9)`",["(x + 5)/((x − 3)(x + 3))","(x + 7)/((x − 3)(x + 3))","(x − 1)/((x − 3)(x + 3))","(x + 5)/(x² + 9)"],"المقام المشترك (x−3)(x+3). البسط = 2(x+3) − (x+1) = 2x+6−x−1 = x+5."],
+[4,"في دائرة نصف قطرها 10 cm وتر طوله 16 cm. ما بعد الوتر عن مركز الدائرة؟",["6 cm","8 cm","12 cm","4 cm"],"العمود من المركز على الوتر ينصّفه: نصف الوتر 8. البعد = √(10² − 8²) = √36 = 6 cm."],
+[4,"من نقطة P خارج دائرة مركزها O رُسم المماسان PA و PB (A و B نقطتا التماس)، وكانت `∠APB = 50°`. أوجد `∠OAB`.",["25°","40°","65°","50°"],"PA = PB فالمثلث PAB متساوي الساقين: ∠PAB = (180−50)/2 = 65°. وOA ⟂ PA فـ ∠OAB = 90° − 65° = 25°."],
+[4,"A و B نقطتان على دائرة مركزها O و `∠AOB = 110°`. النقطة D على القوس الأصغر AB. أوجد `∠ADB` بالدرجات.","125","الزاوية المحيطية على القوس الأكبر = 55°. الزاويتان المقابلتان في الشكل الرباعي الدائري مجموعهما 180°، إذن ∠ADB = 180 − 55 = 125°."],
+[4,"في الشكل الرباعي الدائري ABCD: `∠ABC = 2x + 10` و `∠ADC = 3x − 20`. ما قياس `∠ADC`؟",["94°","86°","76°","104°"],"الزاويتان المتقابلتان مجموعهما 180°: 5x − 10 = 180 ⇒ x = 38. ∠ADC = 3(38) − 20 = 94°."],
+[4,"المثلث ABT مرسوم داخل دائرة، والمماس عند T يصنع مع الوتر TA زاوية 48°، ويصنع في الجهة الأخرى مع الوتر TB زاوية 62°. أوجد `∠ATB` بالدرجات.","70","الزوايا على المستقيم المماس عند T: 48 + ∠ATB + 62 = 180 ⇒ ∠ATB = 70°. (والتحقق: ∠TBA = 48° و ∠TAB = 62° بنظرية القطعة المتبادلة.)"],
+[4,"AB قطر في دائرة، C نقطة عليها، `∠CAB = 35°`. المماس عند C يقطع امتداد AB في D بعد B. أوجد `∠CDB`.",["20°","35°","55°","25°"],"∠ACB = 90° فـ ∠CBA = 55°. بنظرية القطعة المتبادلة ∠DCB = ∠CAB = 35°. الزاوية CBA خارجية للمثلث CBD: 55 = 35 + ∠CDB ⇒ ∠CDB = 20°."],
+[4,"دائرة نصف قطرها 13 cm، فيها وتران متوازيان طولاهما 24 cm و 10 cm يقعان في جهتين متقابلتين من المركز. ما المسافة بين الوترين بالسنتيمتر؟","17","بعد الوتر 24: √(169 − 144) = 5. بعد الوتر 10: √(169 − 25) = 12. في جهتين متقابلتين: 5 + 12 = 17 cm."],
+[4,"النقطة P تبعد 13 cm عن مركز دائرة نصف قطرها 5 cm، والمماسان من P يمسّان الدائرة في A و B. ما محيط الشكل الرباعي OAPB (O المركز)؟",["34 cm","24 cm","30 cm","29 cm"],"طول المماس = √(13² − 5²) = 12. المحيط = 5 + 12 + 12 + 5 = 34 cm."],
+[5,"المتوسط الحسابي لخمسة أعداد 12. أُضيف عدد سادس فصار المتوسط 14. ما العدد المضاف؟",["24","26","14","20"],"مجموع الخمسة = 60. مجموع الستة = 6 × 14 = 84. العدد المضاف = 84 − 60 = 24."],
+[5,"الجدول التكراري: `0<x≤10` : 4 ، `10<x≤20` : 6 ، `20<x≤30` : 8 ، `30<x≤40` : 2. قدّر المتوسط الحسابي.","19","مراكز الفئات: 5، 15، 25، 35. مجموع (التكرار × المركز) = 20 + 90 + 200 + 70 = 380. المتوسط = 380 ÷ 20 = 19."],
+[5,"الأعداد `2, 5, 7, x, 11, 12, 16` مرتبة تصاعديًا ومتوسطها الحسابي 9. ما وسيطها؟",["10","7","9","11"],"المجموع = 63 ⇒ 53 + x = 63 ⇒ x = 10، وهو الحد الأوسط في الترتيب (الرابع من 7)، فالوسيط = 10."],
+[5,"درجات من 1 إلى 5 وتكراراتها `3, x, 6, 4, 2` على الترتيب، والمتوسط 3. أوجد x.",["2","3","4","1"],"مج ك = 15 + x ، مج (ك × د) = 3 + 2x + 18 + 16 + 10 = 47 + 2x. 47 + 2x = 3(15 + x) = 45 + 3x ⇒ x = 2."],
+[5,"أوجد المدى الربيعي للبيانات: `3, 5, 6, 8, 9, 11, 12, 14, 15, 17, 20`","9","n=11: الوسيط 11. النصف الأدنى (3,5,6,8,9) وسيطه Q₁ = 6. النصف الأعلى (12,14,15,17,20) وسيطه Q₃ = 15. المدى الربيعي = 15 − 6 = 9."],
+[5,"مخطط صندوقي: أصغر قيمة 4، `Q₁ = 10`، الوسيط 15، `Q₃ = 24`، أكبر قيمة 40. أي العبارات صحيحة؟",["75% من القيم لا تزيد على 24","المدى الربيعي = 16","المدى = 44","50% من القيم تقع بين 10 و 40"],"Q₃ = 24 يعني أن 75% من القيم ≤ 24. المدى الربيعي = 14 والمدى = 36. وما بين Q₁ و max هو 75% لا 50%."],
+[5,"في صف (أ) 20 طالبًا بمتوسط 62، وفي صف (ب) 30 طالبًا بمتوسط 72. ما متوسط الصفين معًا؟","68","المجموع = 20×62 + 30×72 = 1240 + 2160 = 3400. المتوسط = 3400 ÷ 50 = 68."],
+[5,"أُضيف العدد 6 إلى كل قيمة في مجموعة بيانات. أي المقياسين لم يتغيرا؟",["المدى والمدى الربيعي","المتوسط والمدى","الوسيط والمدى الربيعي","المتوسط والوسيط"],"الإزاحة تزيد المتوسط والوسيط بمقدار 6، لكن الفروق بين القيم ثابتة فلا يتغير المدى ولا المدى الربيعي."],
+[6,"`y` تتناسب طرديًا مع `x²`، وقيمتها 18 عندما `x = 3`. ما قيمة y عندما `x = 5`؟",["50","30","90","25"],"y = kx² ⇒ 18 = 9k ⇒ k = 2. إذن y = 2 × 25 = 50."],
+[6,"`y` تتناسب عكسيًا مع `√x`، وقيمتها 6 عندما `x = 16`. ما قيمة x عندما `y = 4`؟",["36","24","64","9"],"y = k/√x ⇒ 6 = k/4 ⇒ k = 24. 4 = 24/√x ⇒ √x = 6 ⇒ x = 36."],
+[6,"`y` تتناسب طرديًا مع `x³`. إذا زادت x بنسبة 20%، فما النسبة المئوية لزيادة y؟ (اكتب العدد فقط)","72.8","القيمة الجديدة لـ y = (1.2)³ = 1.728 من القيمة الأصلية، أي زيادة 72.8%."],
+[6,"يلزم 6 عمال لإنجاز عمل في 20 يومًا. بعد 5 أيام انضم 3 عمال، فصار العدد 9 عمال. ما العدد الكلي للأيام اللازمة لإنجاز العمل؟",["15","10","12","13.3"],"العمل الكلي = 6×20 = 120 عامل-يوم. أُنجز 6×5 = 30، والباقي 90. بـ 9 عمال: 90÷9 = 10 أيام. الكلي = 5 + 10 = 15 يومًا."],
+[6,"الضغط P يتناسب عكسيًا مع الحجم V. عندما `V = 5` يكون `P = 2.4`. إذا نقص الحجم بنسبة 25%، فما قيمة P الجديدة؟","3.2","PV = 12. الحجم الجديد = 0.75×5 = 3.75. P = 12 ÷ 3.75 = 3.2."],
+[6,"`y` تتناسب طرديًا مع `x`، و`z` تتناسب عكسيًا مع `y²`. عندما `x = 2` يكون `z = 6`. ما قيمة z عندما `x = 4`؟",["1.5","3","6","0.75"],"y = ax ⇒ z = k/y² = c/x². 6 = c/4 ⇒ c = 24. عند x=4: z = 24/16 = 1.5."],
+[6,"ثمن أنبوب C يتناسب طرديًا مع مربع نصف قطره r ومع طوله L. عندما `r = 2` و `L = 5` يكون الثمن 30. ما الثمن عندما `r = 3` و `L = 4`؟",["54","36","48","81"],"C = k r² L ⇒ 30 = k × 4 × 5 ⇒ k = 1.5. إذن C = 1.5 × 9 × 4 = 54."],
+[7,"خط الاتجاه (أفضل ملاءمة) في مخطط الانتشار يمر بالنقطتين `(10, 40)` و `(30, 20)`. قدّر y عندما `x = 24`.",["26","16","44","34"],"الميل = (20−40)/(30−10) = −1. y − 40 = −(x − 10) ⇒ y = 50 − x. عند x=24: y = 26."],
+[7,"في مدرّج تكراري فئة (10 – 25) كثافتها التكرارية 3.2. ما تكرار هذه الفئة؟",["48","3.2","12","32"],"التكرار = الكثافة التكرارية × عرض الفئة = 3.2 × 15 = 48."],
+[7,"مدرّج تكراري: الفئة `0<x≤4` كثافتها 3، و`4<x≤10` كثافتها 5، و`10<x≤20` كثافتها 1.5. قدّر عدد القيم الأكبر من 7.","30","من 7 إلى 10: عرض 3 × 5 = 15. الفئة 10–20: 10 × 1.5 = 15. المجموع = 30."],
+[7,"فئة `15 < x ≤ 35` تكرارها 36 في مدرّج تكراري. ما ارتفاع عمودها؟",["1.8","0.9","3.6","1.2"],"عرض الفئة = 20. الارتفاع (الكثافة التكرارية) = 36 ÷ 20 = 1.8."],
+[7,"التكرار التراكمي لأعمار (حتى الحد الأعلى): `≤10` : 4 ، `≤20` : 14 ، `≤30` : 34 ، `≤40` : 52 ، `≤50` : 60. قدّر الوسيط.","28","الوسيط هو القيمة رقم 30، وتقع في الفئة 20–30 (من 14 إلى 34). الوسيط ≈ 20 + (30−14)/(34−14) × 10 = 28."],
+[7,"بيانات الفقرة السابقة نفسها: `≤30` : 34 ، `≤40` : 52 ، `≤50` : 60 … قدّر عدد القيم الأكبر من 35.",["17","43","18","9"],"التكرار التراكمي عند 35 ≈ 34 + (5/10)×18 = 43. القيم الأكبر من 35 = 60 − 43 = 17."],
+[7,"قيم x: `2, 4, 6, 8, 10` وقيم y: `7, 9, 14, 15, 20`. خط الاتجاه يمر بنقطة المتوسطين وميله 1.5. قدّر y عندما `x = 12`.",["22","24","19","18"],"x̄ = 6 و ȳ = 65/5 = 13. y − 13 = 1.5(x − 6). عند x=12: y = 13 + 9 = 22."],
+[7,"مدرّج تكراري: `0–10` كثافته 1.2 ، `10–30` كثافته 2.4 ، `30–40` كثافته 3 ، `40–60` كثافته 1.8. قدّر الوسيط.","31","التكرارات: 12 ، 48 ، 30 ، 36 ⇒ المجموع 126. الوسيط هو القيمة 63. التراكمي حتى 30 هو 60، فالوسيط في الفئة 30–40: 30 + (63−60)/30 × 10 = 31."],
+[7,"في منحنى التكرار التراكمي، يدل أشد أجزاء المنحنى انحدارًا على الفئة ذات:",["أكبر كثافة تكرارية","أكبر عرض","الوسيط","أقل تكرار"],"الميل في المنحنى التراكمي = تغير التكرار ÷ تغير القيمة = الكثافة التكرارية، فأشد انحدار يعني أعلى كثافة."],
+[8,"إذا كانت `f(x) = 2x² − 3x + 1` فما قيمة `f(−2)`؟",["15","3","−13","1"],"f(−2) = 2(4) − 3(−2) + 1 = 8 + 6 + 1 = 15."],
+[8,"`f(x) = x² − 2x` و `g(x) = 3x − 6`. ما مجموع قيم x التي تحقق `f(x) = g(x)`؟",["5","6","2","−5"],"x² − 2x = 3x − 6 ⇒ x² − 5x + 6 = 0 ⇒ (x−2)(x−3) = 0 ⇒ x = 2 أو 3. المجموع = 5."],
+[8,"`f(x) = (3x + k)/2` و `f(4) = 7`. أوجد `f(−3)`.","-3.5;-7/2","(12 + k)/2 = 7 ⇒ k = 2. f(−3) = (−9 + 2)/2 = −3.5."],
+[8,"ما مجال الدالة `f(x) = √(x − 3)/(x − 5)` ؟",["x ≥ 3 و x ≠ 5","x ≥ 3","x > 3 و x ≠ 5","جميع الأعداد الحقيقية ما عدا 5"],"الجذر يتطلب x − 3 ≥ 0 ⇒ x ≥ 3. والمقام لا يساوي صفرًا ⇒ x ≠ 5."],
+[8,"`f(x) = (x + 4)/3`. أوجد `f⁻¹(5)`.","11","نفرض f(x) = 5 ⇒ x + 4 = 15 ⇒ x = 11. إذن f⁻¹(5) = 11."],
+[8,"`f(x) = x² + ax + b` حيث `f(1) = 6` و `f(−2) = 3`. ما قيمة `f(3)`؟",["18","15","12","21"],"1 + a + b = 6 و 4 − 2a + b = 3. بالطرح: −3 + 3a = 3 ⇒ a = 2، ثم b = 3. f(3) = 9 + 6 + 3 = 18."]
+];
+const L="أبجدهو";
+const sh=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const fm=s=>s.replace(/`([^`]+)`/g,'<span class="m" dir="ltr">$1</span>');
+const nn=s=>String(s).replace(/[٠-٩]/g,d=>d.charCodeAt(0)-1632).replace(/[−–—]/g,'-').replace(/[٫،,]/g,'.').replace(/[\s%٪]/g,'');
+const num=s=>{s=nn(s);let m;if(/^-?\d*\.?\d+$/.test(s))return +s;if(m=s.match(/^(-?\d+)\/(\d+)$/))return m[1]/m[2];return NaN};
+const S=Q.map(q=>({q,o:Array.isArray(q[2])?sh(q[2].map((t,i)=>({t,c:!i}))):null,a:null,t:""}));
+const qs=document.getElementById("qs");let done=false,html="",last=0;
+S.forEach((s,i)=>{const q=s.q;if(q[0]!==last){last=q[0];html+=`<h2 class="u">الوحدة ${["","الأولى","الثانية","الثالثة","الرابعة","الخامسة","السادسة","السابعة","الثامنة"][last]}: ${U[last]}</h2>`}
+html+=`<section class="q" id="q${i}"><div class="qh"><span class="n">${i+1}</span><span class="tag">${s.o?"ضع دائرة حول الإجابة الصحيحة":"حل (اكتب خطوات الحل ثم الجواب النهائي)"}</span></div><div class="qt">${fm(q[1])}</div>`;
+if(s.o)s.o.forEach((o,j)=>html+=`<button class="o" data-q="${i}" data-j="${j}"><b>${L[j]}</b><span>${fm(o.t)}</span></button>`);
+else html+=`<div class="lbl">خطوات الحل (للمراجعة الذاتية):</div><textarea data-w="${i}" placeholder="اكتب حلّك هنا…"></textarea><div class="lbl">الجواب النهائي (عدد فقط):</div><input class="a" data-f="${i}" inputmode="decimal" dir="ltr" placeholder="مثال: 12.5">`;
+html+=`<div class="fb"></div><div class="sol"><b>الحل النموذجي:</b> ${fm(q[3])}</div></section>`});
+qs.innerHTML=html;
+function upd(){const n=S.filter(s=>s.o?s.a!==null:s.a&&s.a.trim()).length;document.getElementById("cnt").textContent=n+" / 60";document.getElementById("pg").style.width=n/.6+"%"}
+qs.addEventListener("click",e=>{const b=e.target.closest(".o");if(!b||done)return;const i=+b.dataset.q,j=+b.dataset.j;S[i].a=j;document.querySelectorAll(`#q${i} .o`).forEach((x,k)=>x.classList.toggle("sel",k===j));upd()});
+qs.addEventListener("input",e=>{if(done)return;const f=e.target.dataset.f;if(f!==undefined){S[f].a=e.target.value;upd()}});
+let started=false,user="",sec=7200;const tm=document.getElementById("tm");
+const tick=setInterval(()=>{if(!started||done)return;sec--;tm.textContent=String(sec/60|0).padStart(2,"0")+":"+String(sec%60).padStart(2,"0");if(sec<=0)finish()},1000);
+function okq(s){if(s.o)return s.a!==null&&s.o[s.a].c;if(!s.a)return false;const v=num(s.a);return String(s.q[2]).split(";").some(x=>Math.abs(num(x)-v)<0.011)}
+function finish(){if(done)return;done=true;clearInterval(tick);const per={};let tot=0;
+S.forEach((s,i)=>{const ok=okq(s),el=document.getElementById("q"+i),u=s.q[0];per[u]=per[u]||[0,0];per[u][1]++;if(ok){tot++;per[u][0]++}
+el.classList.add("show",ok?"ok":"no");const fb=el.querySelector(".fb");fb.className="fb "+(ok?"ok":"no");fb.textContent=ok?"✔ إجابة صحيحة":(s.o&&s.a===null||!s.o&&!s.a?"✘ لم تُجب":"✘ إجابة خاطئة");
+if(s.o)el.querySelectorAll(".o").forEach((b,j)=>{b.disabled=true;if(s.o[j].c)b.classList.add("c");else if(s.a===j)b.classList.add("w")});
+else el.querySelectorAll("textarea,input").forEach(x=>x.disabled=true)});
+const pc=Math.round(tot/.6);let rows="";for(let u=1;u<=8;u++){const p=per[u];rows+=`<div class="ur"><span>${U[u]}</span><div class="prog"><i style="width:${p[0]/p[1]*100}%"></i></div><span>${p[0]}/${p[1]}</span></div>`}
+const r=document.getElementById("res");r.style.display="block";
+r.innerHTML=`<div>نتيجتك</div><div class="big">${tot} / 60</div><div>${pc}% — ${pc>=90?"ممتاز! 🏆":pc>=75?"جيد جدًا 👏":pc>=50?"جيد، راجع الحلول 📚":"تحتاج مراجعة أكثر 💪"}</div><div style="margin-top:14px">${rows}</div><p class="lbl">مرّر للأسفل لمراجعة كل سؤال مع حله النموذجي.</p><button class="btn g" onclick="location.reload()">إعادة الامتحان بترتيب خيارات جديد</button>`;
+S.forEach((s,i)=>{if(okq(s))return;const el=document.getElementById("q"+i),c=s.o?s.o.find(o=>o.c).t:String(s.q[2]).split(";")[0],y=s.o?(s.a===null?"لم تُجب":s.o[s.a].t):(s.a||"لم تُجب"),d=document.createElement("div");d.className="ex";d.innerHTML='<div class="lbl">إجابتك: <b></b> · الصحيحة: <b></b></div><button class="btn g">🤔 اشرح لي أين أخطأت ولماذا</button><pre hidden></pre>';const b=d.querySelectorAll("b");b[0].textContent=y;b[1].textContent=c;const bt=d.querySelector("button"),pr=d.querySelector("pre");bt.onclick=async()=>{bt.disabled=true;pr.hidden=false;pr.textContent="جارٍ التحليل…";try{const sm=await claude.use("sample");if(!sm)throw 0;const rs=await sm("أنت معلم رياضيات للصف العاشر. اشرح بالعربية وبإيجاز لطالب أخطأ في هذا السؤال.\nالسؤال: "+s.q[1].replace(/`/g,"")+"\nإجابة الطالب: "+y+(s.o?"":"\nخطوات الطالب: "+(document.querySelector('[data-w="'+i+'"]').value||"لم يكتب"))+"\nالجواب الصحيح: "+c+"\nالحل النموذجي: "+s.q[3].replace(/`/g,"")+"\nاكتب أربعة أقسام بهذه العناوين بالضبط: ❌ ما الخطأ؟ / ✅ الجواب الصحيح / 🧠 لماذا أخطأت؟ (اشرح الخطأ الذي أدى إلى إجابتهم تحديدًا) / 📝 طريقة الحل الصحيحة خطوة بخطوة. بدون رموز Markdown.");pr.textContent=rs.text}catch(e){pr.textContent="❌ إجابتك: "+y+"\n✅ الصحيح: "+c+"\n📝 "+s.q[3].replace(/`/g,"")}};el.appendChild(d)});
+(async()=>{const st=document.createElement("p");st.className="lbl";r.appendChild(st);try{const db=await claude.use("db");if(!db)throw 0;const us=await claude.use("user"),uid=await us.id();await db.doc("results/"+uid).set({name:user,score:tot,total:60,pct:pc,ts:Date.now(),secs:7200-sec,units:per});st.textContent="✔ تم حفظ نتيجتك وإرسالها إلى المعلم"}catch(e){st.textContent="⚠ تعذّر حفظ النتيجة (تأكد أنك مسجَّل الدخول). نتيجتك: "+user+" — "+tot+"/60"}})();
+document.getElementById("sub").style.display="none";scrollTo({top:0,behavior:"smooth"})}
+document.getElementById("sub").onclick=()=>{const n=S.filter(s=>s.o?s.a!==null:s.a&&s.a.trim()).length;if(n<60&&!confirm("لم تُجب عن "+(60-n)+" سؤالًا. هل تريد التسليم؟"))return;finish()};
+const $=id=>document.getElementById(id);
+$("go").onclick=()=>{const n=$("nm").value.trim();if(!n){$("er").textContent="اكتب اسمك أولًا";return}user=n;started=true;sec=7200;$("lg").remove()};
+$("tr").onclick=async()=>{if($("pw").value!=="112233"){$("tb").textContent="كلمة المرور غير صحيحة";return}$("er").textContent="";const tb=$("tb");tb.textContent="جارٍ التحميل…";try{const db=await claude.use("db");if(!db)throw 0;const sn=await db.collection("results").orderBy("ts","desc").get();if(!sn.docs.length){tb.textContent="لا توجد نتائج بعد";return}const t=document.createElement("table");t.className="rt";t.innerHTML="<tr><th>الاسم</th><th>العلامة</th><th>%</th><th>التاريخ</th></tr>";sn.docs.forEach(d=>{const x=d.data(),tr=t.insertRow();[x.name,x.score+"/"+x.total,x.pct+"%",new Date(x.ts).toLocaleString("ar")].forEach(v=>{tr.insertCell().textContent=v})});tb.replaceChildren(t)}catch(e){tb.textContent="تعذّر عرض النتائج: هذه القائمة متاحة لمالك الصفحة والمحررين فقط."}};
+</script>
+</body>
+</html>
